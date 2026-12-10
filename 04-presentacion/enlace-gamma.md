@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+enlace jejox
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
